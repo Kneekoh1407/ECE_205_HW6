@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/ncruz1407/Desktop/ECE 205/HW6/hw6_p2'
+relocations:     []
+...
